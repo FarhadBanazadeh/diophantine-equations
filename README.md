@@ -1,16 +1,16 @@
-# A Unified Pell-Orbit Theory for Diophantine Equations
+# A Unified Pell-Orbit Theory for Diophantine Equations x²+(x+d)²=y²
 
 ![Research](https://img.shields.io/badge/Research-Number%20Theory-blue)
 ![OEIS](https://img.shields.io/badge/OEIS-73%20Cases-green)
 ![LaTeX](https://img.shields.io/badge/LaTeX-Revised%20Source-orange)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23592032.svg)](https://doi.org/10.5281/zenodo.23592032)
-**HAL Open Science:** [hal-05854815](https://hal.science/hal-05854815)
+[![HAL](https://img.shields.io/badge/HAL-hal--05854815-blue)](https://hal.science/hal-05854815)
 
 ## Research Overview
 
 This repository accompanies the research manuscript:
 
-**A Unified Pell-Orbit Theory for the Diophantine Equation x² + (x+d)² = y²: Complete Parametrization, Recurrences, and an OEIS Catalogue**
+**A Unified Pell-Orbit Theory for the Diophantine Equation x²+(x+d)²=y²: Complete Parametrization, Recurrences, and an OEIS Catalogue**
 
 **Author:** Farhad Banazadeh  
 **Affiliation:** Independent Mathematical Researcher  
