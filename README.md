@@ -4,6 +4,7 @@
 ![OEIS](https://img.shields.io/badge/OEIS-73%20Cases-green)
 ![LaTeX](https://img.shields.io/badge/LaTeX-Revised%20Source-orange)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23592032.svg)](https://doi.org/10.5281/zenodo.23592032)
+**HAL Open Science:** [hal-05854815](https://hal.science/hal-05854815)
 
 ## Research Overview
 
@@ -205,6 +206,15 @@ Zenodo.
 
 https://doi.org/10.5281/zenodo.23592032
 
+### Open Access Repositories
+
+The same research manuscript is publicly available through the following scientific repositories:
+
+- **Zenodo:** https://doi.org/10.5281/zenodo.23592032
+- **HAL Open Science:** https://hal.science/hal-05854815
+
+Both records refer to the same research manuscript by Farhad Banazadeh.
+
 ### BibTeX
 
 ```bibtex
@@ -229,6 +239,7 @@ Independent Mathematical Researcher
 - [DataCite Commons](https://commons.datacite.org/orcid.org/0009-0004-7023-0298)
 - [OEIS Research Profile](https://oeis.org/wiki/User:Farhad_Banazadeh)
 - [Zenodo Research Manuscript](https://doi.org/10.5281/zenodo.23592032)
+- https://hal.science/hal-05854815
 
 ## 13. Research Keywords
 
