@@ -155,6 +155,13 @@ Selected examples:
 | 6241 | [A396534](https://oeis.org/A396534) | 5 |
 
 The complete 73-case catalogue is presented in Section 11 of the original research manuscript.
+This OEIS entry is one of 73 integer sequences systematically analyzed in:
+
+Banazadeh, Farhad (2026). "A Unified Pell-Orbit Theory for the Diophantine Equation x^2+(x+d)^2=y^2: Complete Parametrization, Recurrences, and an OEIS Catalogue." Zenodo. https://doi.org/10.5281/zenodo.23592032.
+
+Complete catalogue of 73 OEIS entries:
+
+A241976, A076296, A118120, A118337, A118674, A129288, A118675, A118554, A118673, A129289, A118676, A129298, A129836, A157119, A161478, A129837, A129992, A129544, A161482, A206426, A130608, A161486, A185394, A129993, A198294, A130609, A129625, A204765, A129991, A207058, A129626, A205644, A207059, A129640, A205672, A129999, A118611, A130610, A207060, A129641, A207061, A130645, A130004, A129642, A207075, A207076, A207077, A207078, A129725, A309998, A101152, A130005, A111258, A115135, A130013, A130646, A122694, A123654, A129010, A130647, A129857, A130014, A129974, A129975, A331265, A130017, A332000, A118630, A201916, A396526, A396534, A118576, A201917.
 
 Each dedicated catalogue entry examines the corresponding prime factorization, orbit counts, canonical seeds, sequence terms, Pythagorean triples, and recurrence relations.
 
